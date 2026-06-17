@@ -1,4 +1,4 @@
-# Simulador del Mundial 2026 - Java MVC
+#  Simulador del Mundial 2026 - Java MVC
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
@@ -6,7 +6,7 @@
 
 Aplicación de consola desarrollada en Java que actúa como un simulador y gestor del Mundial de Fútbol 2026. El proyecto está construido siguiendo estrictamente el **Patrón de Arquitectura MVC (Modelo-Vista-Controlador)** y conecta con bases de datos relacionales y servicios web externos.
 
-## Características Principales
+##  Características Principales
 
 - **Consumo de API REST en tiempo real:** Conexión mediante `HttpClient` nativo de Java a una API externa para obtener los resultados reales y el calendario del Mundial 2026.
 - **Parseo de JSON:** Transformación de respuestas JSON masivas a objetos de Java utilizando la librería **Gson** de Google.
@@ -17,7 +17,7 @@ Aplicación de consola desarrollada en Java que actúa como un simulador y gesto
 
 ##  Tecnologías Utilizadas
 
-* **Lenguaje:** Java 17+
+* **Lenguaje:** Java 25+
 * **Gestor de Dependencias:** Maven
 * **Base de Datos:** MySQL (Driver JDBC 8.0.33)
 * **Librerías Externas:** Gson (Tratamiento de JSON)
